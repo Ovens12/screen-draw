@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Сборка / дистрибутивы
+build/
+dist/
+
+# IDE и ОС
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
